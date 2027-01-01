@@ -131,7 +131,7 @@ private fun WebOsStoreApp(viewModel: StoreViewModel = viewModel()) {
         add(StoreTab.AppsGames)
     }
     val showBottomBar = if (currentRoute.isNotEmpty()) {
-        currentRoute != "welcome" && !initialCatalogLoading
+        currentRoute != "welcome" && currentRoute != "settings" && !initialCatalogLoading
     } else {
         uiState.hasDeviceConfig && !initialCatalogLoading
     }
