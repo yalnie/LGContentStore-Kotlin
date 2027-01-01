@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LG Content Store</string>
+
+    <!-- Navigation -->
+    <string name="nav_main">MAIN</string>
+    <string name="nav_tv_shows">TV Shows</string>
+    <string name="nav_movies">Movies</string>
+    <string name="nav_premium">Premium</string>
+    <string name="nav_apps_games">Apps &amp; Games</string>
+
+    <!-- Common -->
+    <string name="retry">Retry</string>
+    <string name="close">close</string>
+    <string name="cancel">cancel</string>
+    <string name="free">Free</string>
+    <string name="app_label">App</string>
+    <string name="na">N/A</string>
+    <string name="see_all">more</string>
+    <string name="back_desc">back</string>
+    <string name="settings_desc">Settings</string>
+    <string name="copy_command">Copy command</string>
+    <string name="copied_path">Copied: %1$s</string>
+
+    <!-- Home -->
+    <string name="section_top_apps">Top Apps &amp; Games</string>
+    <string name="section_premium">Premium</string>
+    <string name="section_tv_shows">TV Shows</string>
+    <string name="section_movies">Movies</string>
+
+    <!-- Apps & Games -->
+    <string name="apps_games_title">Apps &amp; Games</string>
+    <string name="apps_games_subtitle">%1$s • %2$s</string>
+    <string name="no_apps_in">No apps in %1$s • %2$s</string>
+
+    <!-- Premium / Media -->
+    <string name="premium_subtitle">Featured premium apps for your region</string>
+    <string name="no_region_content">No %1$s available for this region.</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">Search</string>
+    <string name="clear_desc">Clear</string>
+    <string name="remove_desc">Remove</string>
+    <string name="suggested_keywords">Suggested Keywords</string>
+    <string name="popular_keywords">Popular Keywords</string>
+    <string name="recent_searches">Recent Searches</string>
+    <string name="recent_results">Recent Results</string>
+    <string name="clear_all">Clear all</string>
+    <string name="no_results_for">No results for “%1$s”</string>
+    <string name="search_section_other">Contents</string>
+    <string name="meta_separator"> • </string>
+    <string name="preview_counter_format">%1$d / %2$d</string>
+    <string name="media_provider">Provider: %1$s</string>
+
+    <!-- App details -->
+    <string name="ratings_package_info">Details</string>
+    <string name="package_id_format">Package ID: %1$s</string>
+    <string name="numeric_package_id_format">Numeric Package ID: %1$s</string>
+    <string name="seller_id_format">Seller ID: %1$s</string>
+    <string name="media_details_title">Details</string>
+    <string name="media_type_format">Type: %1$s</string>
+    <string name="media_people_title">People</string>
+    <string name="recommendations_title">Recommendations</string>
+    <string name="media_trailers_photos_title">Trailers &amp; Photos</string>
+    <string name="label_value_format">%1$s: %2$s</string>
+    <string name="label_rating">Rating</string>
+    <string name="label_category">Category</string>
+    <string name="label_genre">Genre</string>
+    <string name="label_running_time">Running Time</string>
+    <string name="label_release_year">Release Year</string>
+    <string name="label_min">min</string>
+    <string name="label_ratings_word">ratings</string>
+    <string name="label_seller">Seller</string>
+    <string name="label_version">Version</string>
+    <string name="label_updated">Updated</string>
+    <string name="label_director">Director</string>
+    <string name="label_cast">Cast</string>
+    <string name="label_synopsis">Synopsis</string>
+    <string name="rating_count_format">%1$.1f / 5.0 (%2$d %3$s)</string>
+    <string name="media_episode_labeled_format">%1$s %2$s • %3$s</string>
+    <string name="media_episodes_title">Episode</string>
+    <string name="other_seasons">OTHER SEASONS</string>
+    <string name="watch_now">Watch Now</string>
+    <string name="rate_this_app">Rate this Content.</string>
+    <string name="submit_rating">Submit</string>
+    <string name="rating_submitted">Thanks for your rating!</string>
+    <string name="rating_failed_format">Could not submit rating: %1$s</string>
+    <string name="rating_dialog_title">Rate this Content.</string>
+    <string name="rating_stars_format">%1$d / 5</string>
+    <string name="rating_submitting">Submitting...</string>
+    <string name="rating_average_format">%1$.1f / 5.0</string>
+    <string name="packed_size_format">Packed (.ipk) Size: %1$s</string>
+    <string name="unpacked_size_format">Unpacked Size: %1$s</string>
+    <string name="age_rating_format">Age Rating: %1$s</string>
+    <string name="age_all">All</string>
+    <string name="age_plus_format">%1$d+</string>
+    <string name="system_requirements">System Requirements</string>
+    <string name="cap_internet">Internet</string>
+    <string name="cap_magic_remote">Magic Remote</string>
+    <string name="cap_3d">3D</string>
+    <string name="cap_camera">Camera</string>
+    <string name="cap_gamepad">Gamepad</string>
+    <string name="screenshots">Screenshots</string>
+    <string name="description">Description</string>
+    <string name="no_description">No Contents.</string>
+    <string name="preview_image_desc">Image preview</string>
+    <string name="video_play_failed">Could not play video</string>
+    <string name="video_speed_2x">2x</string>
+    <string name="video_time_hms_format">%1$d:%2$02d:%3$02d</string>
+    <string name="video_time_ms_format">%1$d:%2$02d</string>
+    <string name="video_seek_forward_format">+%1$ds</string>
+    <string name="video_seek_backward_format">-%1$ds</string>
+    <string name="download_image">Download image</string>
+    <string name="download_video">Download video</string>
+    <string name="video_saved_format">Saved video: %1$s</string>
+    <string name="saving_image">Saving...</string>
+    <string name="image_saved_format">Saved image: %1$s</string>
+    <string name="image_save_failed">Could not save image: %1$s</string>
+    <string name="downloading">Downloading...</string>
+    <string name="decrypting">Decrypting...</string>
+    <string name="download_encrypted_ipk">Download .ipk</string>
+    <string name="fetching_metadata">Preparing download...</string>
+    <string name="progress_format">%1$s / %2$s (%3$d%%)</string>
+    <string name="downloaded_size_format">Downloaded %1$s</string>
+    <string name="saved_format">Saved (%1$s): %2$s</string>
+
+    <!-- Settings / Downloads -->
+    <string name="settings_title">Settings &amp; Downloads</string>
+    <string name="settings_subtitle">Store preferences, setup guide and saved packages</string>
+    <string name="settings_preferences">Store Preferences</string>
+    <string name="force_enable_media">Force enable TV Shows and Movies</string>
+    <string name="force_enable_media_desc">Show TV Shows and Movies even when the Content Store hides them for this region</string>
+    <string name="store_country_language">Store Country &amp; Language</string>
+    <string name="current_country_language">Country: %1$s   •   Language: %2$s</string>
+    <string name="change_country">Change Country</string>
+    <string name="change_language">Change Language</string>
+    <string name="loading_locales">Loading LG country/language list...</string>
+    <string name="load_locales_failed">Failed to load LG locale list</string>
+    <string name="change_country_title">Change Country</string>
+    <string name="change_language_title">Change Language</string>
+    <string name="country_item_format">%1$s (%2$s)</string>
+    <string name="language_item_format">%1$s (%2$s)</string>
+    <string name="format_zero_bytes">0 B</string>
+    <string name="format_bytes">%1$d B</string>
+    <string name="format_kb">%1$.1f KB</string>
+    <string name="format_mb">%1$.2f MB</string>
+    <string name="format_gb">%1$.2f GB</string>
+    <string name="tv_data_title">TV Data Files</string>
+    <string name="tv_data_description">The store uses files imported from your own TV. Open the Welcome page to import or replace them, or view the setup guide.</string>
+    <string name="status_imported">Imported</string>
+    <string name="status_not_imported">Not imported</string>
+    <string name="open_welcome_guide">Open Welcome Guide</string>
+    <string name="downloaded_ipk_files">Downloaded .ipk Files (%1$d)</string>
+    <string name="no_ipk_files">No .ipk files downloaded yet.</string>
+    <string name="file_info_format">%1$s • %2$s</string>
+
+    <!-- Welcome / setup -->
+    <string name="welcome_title">Welcome!</string>
+    <string name="welcome_import_title">Import your TV files</string>
+    <string name="welcome_file_device_json">device.json</string>
+    <string name="welcome_file_cmdline">/proc/cmdline</string>
+    <string name="import_device_json">Import device.json</string>
+    <string name="import_cmdline">Import cmdline</string>
+    <string name="paste_device_json">Paste device.json</string>
+    <string name="paste_cmdline">Paste cmdline</string>
+    <string name="paste_device_json_title">Paste device.json</string>
+    <string name="paste_device_json_label">Paste the JSON content of device.json</string>
+    <string name="paste_cmdline_title">Paste cmdline</string>
+    <string name="paste_cmdline_label">Paste the contents of /proc/cmdline</string>
+    <string name="save_config">Save</string>
+    <string name="welcome_step1_title">Get device.json from your TV</string>
+    <string name="welcome_step1_body">Run this command on your TV’s terminal (or via webOS Dev Manager):</string>
+    <string name="welcome_command_label">Command</string>
+    <string name="welcome_cmd_device_json">luna-send -n 1 -f luna://com.webos.service.sdx/getHttpHeaderForServiceRequest \'{}\' &gt; /tmp/device.json</string>
+    <string name="welcome_step1_path">This writes the header file to %1$s on your TV.</string>
+    <string name="welcome_step2_title">Get /proc/cmdline from your TV</string>
+    <string name="welcome_step2_body">The second file is already on your TV at %1$s.</string>
+    <string name="welcome_step2_note">It contains the TV’s device identifiers and is used for automatic package decryption.</string>
+    <string name="welcome_dev_manager_tip">Tip: You can use the webOS Dev Manager app to connect to your TV and download /tmp/device.json and /proc/cmdline straight to your phone, then import them here with the buttons above.</string>
+    <string name="welcome_continue">Continue to Store</string>
+    <string name="welcome_path_device_json">/tmp/device.json</string>
+    <string name="welcome_path_cmdline">/proc/cmdline</string>
+
+    <!-- Status messages -->
+    <string name="msg_refresh_failed">Session refresh failed: %1$s</string>
+    <string name="msg_importing_device_json">Importing device.json...</string>
+    <string name="msg_device_json_imported">device.json imported (country: %1$s). Store is ready.</string>
+    <string name="msg_invalid_json">Invalid device.json: %1$s</string>
+    <string name="msg_file_read_failed">Could not read the selected file.</string>
+    <string name="msg_cmdline_imported">cmdline imported</string>
+    <string name="msg_cmdline_invalid">No ethaddr entry found. Choose the TV’s /proc/cmdline file.</string>
+    <string name="msg_cmdline_import_failed">Cmdline import failed: %1$s</string>
+    <string name="msg_changing_country">Changing country to %1$s...</string>
+    <string name="msg_country_changed">Country changed to %1$s (%2$s)</string>
+    <string name="msg_country_change_failed">Country change failed: %1$s</string>
+    <string name="msg_changing_language">Changing store language to %1$s...</string>
+    <string name="msg_language_changed">Store language changed to %1$s</string>
+    <string name="msg_language_change_failed">Language change failed: %1$s</string>
+    <string name="msg_missing_cek">This package is protected and its license could not be fetched automatically. Re-import device.json and cmdline from the Welcome page, then try again.</string>
+    <string name="msg_decryption_failed">Could not decrypt package: %1$s</string>
+    <string name="msg_ro_missing_still">License response did not match the requested package (%1$s)</string>
+    <string name="msg_ro_fetch_failed">Could not fetch package license: %1$s</string>
+    <string name="msg_could_not_read_control">could not read package metadata</string>
+    <string name="msg_no_device_id">cmdline not imported. Open the Welcome page and import /proc/cmdline first.</string>
+    <string name="msg_ro_no_licenses">License response was empty</string>
+    <string name="msg_ro_exchange_failed">License exchange failed</string>
+    <string name="msg_no_device_config">Import device.json from the Welcome page first.</string>
+    <string name="msg_failed_fetch_metadata">Failed to fetch .ipk metadata</string>
+    <string name="msg_empty_file_url">Empty file URL in response</string>
+    <string name="msg_cdn_failed">Download failed: HTTP %1$d</string>
+    <string name="msg_save_failed">Could not save to Download/ContentStore: %1$s</string>
+    <string name="msg_empty_download_body">Empty download body</string>
+    <string name="msg_auth_failed">Authentication failed: HTTP %1$d</string>
+    <string name="msg_session_missing">Session ID missing in authentication response</string>
+    <string name="msg_app_not_found">App “%1$s” not found on SDP</string>
+    <string name="msg_fileurl_missing">Download URL not found in response</string>
+    <string name="msg_failed_load_store">Failed to load LG Content Store</string>
+    <string name="msg_search_failed">Search failed</string>
+    <string name="msg_failed_load_details">Failed to load app details</string>
+    <string name="msg_lg_locale_api_failed">LG locale API HTTP %1$d</string>
+    <string name="msg_app_error">Error %1$s</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.WebOSStore" parent="android:Theme.Material.NoActionBar" />
+
+    <style name="Theme.WebOSStore.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/ic_launcher_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="postSplashScreenTheme">@style/Theme.WebOSStore</item>
+        <item name="android:windowBackground">@drawable/splash_background</item>
+        <item name="android:colorPrimary">@color/ic_launcher_background</item>
+    </style>
+</resources>
